@@ -1,5 +1,5 @@
 ## Plus
-V1 supports the ChatGPT Plus plan, you can pass `true` the third parameter when calling `addAccount`.
+V1 supports the ChatGPT Plus plan, you can pass `true` to the third parameter when calling `addAccount`.
 ```php
 <?php
 use HaoziTeam\ChatGPT\V1 as ChatGPTV1;
