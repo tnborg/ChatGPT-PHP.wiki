@@ -2,7 +2,7 @@
 V1 supports the ChatGPT Plus plan, you can pass `true` to the third parameter when calling `addAccount`.
 ```php
 <?php
-use HaoziTeam\ChatGPT\V1 as ChatGPTV1;
+use HaoZiTeam\ChatGPT\V1 as ChatGPTV1;
 
 $chatGPT = new ChatGPTV1();
 $chatGPT->addAccount('<your_access_token>', 'first', true);
@@ -14,7 +14,7 @@ $answer = $chatGPT->ask('Hello, how are you?');
 Multi-account polling can effectively solve the rate limit problem caused by a single account.
 ```php
 <?php
-use HaoziTeam\ChatGPT\V1 as ChatGPTV1;
+use HaoZiTeam\ChatGPT\V1 as ChatGPTV1;
 
 $chatGPT = new ChatGPTV1();
 $chatGPT->addAccount('<your_access_token>', 'first');
@@ -28,7 +28,7 @@ Among them, the name can be left blank, and an account will be randomly selected
 V1 supports conversation. After the request is successful, it will return the `conversation_id` and the current `message_id`. Pass these two IDs in the next request to contact the context.
 ```php
 <?php
-use HaoziTeam\ChatGPT\V1 as ChatGPTV1;
+use HaoZiTeam\ChatGPT\V1 as ChatGPTV1;
 
 $chatGPT = new ChatGPTV1();
 $chatGPT->addAccount('<your_access_token>');
@@ -41,7 +41,7 @@ $answer2 = $chatGPT->ask('What can you do?', $answer['conversation_id'], $answer
 All interfaces of V1 are listed here, you can call them as needed.
 ```php
 <?php
-use HaoziTeam\ChatGPT\V1 as ChatGPTV1;
+use HaoZiTeam\ChatGPT\V1 as ChatGPTV1;
 
 $chatGPT = new ChatGPTV1('<base_url>', '<time_out>'); // Global settings
 $chatGPT->addAccount('<your_access_token>', '<name>', '<paid>'); // Add an account to use
