@@ -54,6 +54,4 @@ $chatGPT->generateConversationTitle('<conversation_id>', '<message_id>', '<accou
 $chatGPT->updateConversationTitle('<conversation_id>', '<title>', '<account>'); // Change a conversation's title
 $chatGPT->deleteConversation('<conversation_id>', '<account>'); // Delete a conversation
 $chatGPT->clearConversations('<account>'); // Clear an account's conversations
-$chatGPT->checkFields('<line>'); // Use for stream output
-$chatGPT->formatStreamMessage('<line>'); // Use for stream output
 ```
